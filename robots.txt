@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /panel/
+
+Sitemap: https://pirlostore.github.io/pirlo-topup/sitemap.xml
