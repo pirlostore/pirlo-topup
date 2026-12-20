@@ -422,3 +422,16 @@ section{position:relative}
   .game-card .emblem{width:64px;height:64px}
   .game-card .emblem svg{width:30px;height:30px}
 }
+
+/* ---------- APK / PWA ---------- */
+.btn-apk{
+  color:var(--ink);background:rgba(233,194,126,.08);
+  border:1px solid rgba(233,194,126,.38);
+}
+.btn-apk:hover{background:rgba(233,194,126,.16);border-color:rgba(233,194,126,.7);transform:translateY(-2px)}
+.btn-apk svg{color:var(--gold-hi)}
+@media (max-width:719px){
+  .head-in .btn-apk .apk-label{display:none}
+  .head-in .btn-apk{padding:12px 14px}
+  .head-in .btn-gold{padding:12px 14px;font-size:13px}
+}
